@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+}
+
+.container {
+    margin-top: 40px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    margin-bottom: 30px;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+}
